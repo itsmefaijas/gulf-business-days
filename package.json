@@ -1,0 +1,1 @@
+{ "name": "gulf-business-days", "version": "1.0.0", "description": "Working days and deadlines for Oman and the UAE", "license": "MIT", "author": "Faijas Thacharakkal", "private": true, "main": "workdays.js", "scripts": { "test": "node --test" } }
