@@ -96,3 +96,8 @@ footer a{color:var(--blue);font-weight:600}
 textarea{width:100%;min-height:10rem;padding:.6rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:14px/1.5 ui-monospace,Menlo,Consolas,monospace}
 .big{font-size:1.8rem;font-weight:700;color:var(--blue);margin:.3rem 0}
 .actions button.secondary{background:var(--card);color:var(--text);border:1px solid var(--line)}
+
+/* v3 features */
+.today{margin:.75rem 0;padding:.6rem .8rem;border-radius:var(--r-sm);border:1px solid var(--line)}.today.on{border-color:var(--ok)}.today.off{border-color:var(--err)}
+.mt{width:100%;border-collapse:collapse;margin:.5rem 0}.mt th,.mt td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid var(--line);font-size:.92rem}.mt th{color:var(--muted);font-weight:600}.mt tfoot td{font-weight:700}
+.bridges{list-style:none;padding:0;margin:.5rem 0 0}.bridges li{padding:.6rem 0;border-bottom:1px solid var(--line)}.bridges b{display:block}.bridges span{color:var(--muted);font-size:.9rem}

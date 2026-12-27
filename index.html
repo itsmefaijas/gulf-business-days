@@ -21,9 +21,11 @@
   <main>
     <section class="card">
       <div class="row">
-        <label class="field"><span>Country preset</span><select id="country"><option value="OM">Oman (Fri–Sat weekend)</option><option value="AE">UAE (Sat–Sun weekend)</option><option value="none">No holidays</option></select></label>
+        <label class="field"><span>Country preset</span><select id="country"><option value="OM">Oman (Fri–Sat weekend)</option><option value="AE">UAE (Sat–Sun weekend)</option><option value="SA">Saudi Arabia (Fri–Sat)</option><option value="QA">Qatar (Fri–Sat)</option><option value="BH">Bahrain (Fri–Sat)</option><option value="KW">Kuwait (Fri–Sat)</option><option value="none">No holidays</option></select></label>
         <label class="field"><span>Weekend</span><select id="weekend"><option value="fri-sat">Friday and Saturday</option><option value="sat-sun">Saturday and Sunday</option><option value="fri">Friday only</option><option value="sun">Sunday only</option></select></label>
       </div>
+      <p class="today" id="todayLine"></p>
+      <button type="button" class="secondary" id="share">Copy link to these settings</button>
     </section>
     <section class="card">
       <h2>Working days between two dates</h2>
@@ -40,6 +42,31 @@
         <label class="field"><span>Working days to add (use − to go back)</span><input type="number" id="n" value="10"></label>
       </div>
       <p class="big" id="deadline"></p>
+    </section>
+    <section class="card">
+      <h2>Deadline in working hours</h2>
+      <p class="muted">For service promises like "reply within 48 working hours". Only office hours on working days count.</p>
+      <div class="row">
+        <label class="field"><span>Starts at</span><input type="datetime-local" id="hStart"></label>
+        <label class="field"><span>Working hours</span><input type="number" id="hHours" value="48" min="0" step="0.5"></label>
+      </div>
+      <div class="row">
+        <label class="field"><span>Office opens</span><input type="time" id="hOpen" value="08:00"></label>
+        <label class="field"><span>Office closes</span><input type="time" id="hClose" value="17:00"></label>
+      </div>
+      <p class="big" id="hOut"></p>
+    </section>
+    <section class="card">
+      <h2>Working days in each month</h2>
+      <div class="row"><label class="field"><span>Year</span><select id="ty"></select></label></div>
+      <div style="overflow-x:auto"><table class="mt"><thead><tr><th>Month</th><th>Working days</th><th>Weekend days</th><th>Holidays</th><th>Calendar days</th></tr></thead><tbody id="mtBody"></tbody><tfoot id="mtFoot"></tfoot></table></div>
+      <button type="button" class="secondary" id="mtCsv">Download as CSV</button>
+    </section>
+    <section class="card">
+      <h2>Bridge days: get more time off</h2>
+      <p class="muted">Working days that sit between a holiday and a weekend. Take them as leave to make a longer break.</p>
+      <div class="row"><label class="field"><span>Most leave days to take at once</span><select id="bMax"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></label></div>
+      <ul class="bridges" id="bList"></ul>
     </section>
     <section class="card">
       <h2>Holidays used</h2>
